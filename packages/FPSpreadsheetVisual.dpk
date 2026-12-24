@@ -1,0 +1,25 @@
+package FPSpreadsheetVisual;
+
+{$DESCRIPTION 'FPSpreadsheet: worksheet grid, controls, actions and charts'}
+
+requires
+  rtl,
+  vcl,
+  designide,
+  LclCompat,
+  TAChart;
+
+contains
+  fpsActionsEditor in '../design/fpsactionseditor.pas',
+  fpsVisualReg in '../design/fpsvisualreg.pas',
+  fpsActions in '../src/fpsactions.pas',
+  fpsCanvas in '../src/fpscanvas.pas',
+  fpsGridBase in '../src/fpsgridbase.pas',
+  fpsPost in '../src/fpspost.pas',
+  fpSpreadsheetChart in '../src/fpspreadsheetchart.pas',
+  fpSpreadsheetCtrls in '../src/fpspreadsheetctrls.pas',
+  fpSpreadsheetGrid in '../src/fpspreadsheetgrid.pas',
+  fpsValueList in '../src/fpsvaluelist.pas',
+  fpsvisualutils in '../src/fpsvisualutils.pas';
+
+end.
